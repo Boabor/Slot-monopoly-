@@ -1,0 +1,6 @@
+{
+  "name": "Monopoly Slot",
+  "description": "Classic landscape Monopoly board game where a 3-reel vintage slot machine replaces dice rolls, with multilingual support and streamlined gameplay.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
