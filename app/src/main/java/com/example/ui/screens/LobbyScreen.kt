@@ -46,6 +46,7 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import com.example.BuildConfig
 import com.example.R
 import com.example.localization.AppLanguage
 import com.example.localization.AppStrings
@@ -138,6 +139,12 @@ fun LobbyScreen(
                             text = strings.appSubtitle,
                             style = MaterialTheme.typography.bodyLarge,
                             color = TextOnDark.copy(alpha = 0.92f)
+                        )
+                        Spacer(modifier = Modifier.height(6.dp))
+                        Text(
+                            text = "v${BuildConfig.VERSION_NAME} (#${BuildConfig.VERSION_CODE})",
+                            style = MaterialTheme.typography.labelSmall,
+                            color = BrassBright.copy(alpha = 0.85f)
                         )
                     }
                 }
